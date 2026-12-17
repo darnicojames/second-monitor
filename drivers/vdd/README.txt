@@ -4,7 +4,7 @@ Virtual Display Driver (VDD) setup
 This folder is used by vdd_manager.py to attach a second (extended) monitor
 on the sender laptop. Place one of the supported helpers here:
 
-  - Parsec VDD installer (parsec-vdd*.exe)  -> https://github.com/parsec-cloud/parsec-vdd/releases
+  - Parsec VDD installer (parsec-vdd*.exe)  -> https://github.com/nomi-san/parsec-vdd/releases
   - Virtual Display Driver control exe (VirtualDisplayDriverControl.exe)
   - devcon.exe / nefconw.exe
 

@@ -123,10 +123,12 @@ def setup_driver():
         _run([installers[0]], elevated=True)
         return True, "Launched installer with administrator rights."
     try:
-        webbrowser.open("https://github.com/parsec-cloud/parsec-vdd/releases")
+        webbrowser.open("https://github.com/nomi-san/parsec-vdd/releases")
     except Exception:
         pass
     return False, (
-        "No VDD installer found in drivers/vdd/. Opened Parsec VDD download page. "
+        "No VDD installer found in drivers/vdd/. Opened Parsec VDD download page: "
+        "https://github.com/nomi-san/parsec-vdd/releases\n"
+        "Direct installer: https://builds.parsec.app/vdd/parsec-vdd-0.46.0.0.exe\n"
         "Install a Virtual Display Driver, then restart this app."
     )
