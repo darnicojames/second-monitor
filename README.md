@@ -34,6 +34,9 @@ python receiver.py
 
 ```bash
 pip install -r requirements.txt
+
+Default data port: 55100. Default discovery port: 55102.
+Allow the app through Windows Firewall on TCP 55100 and UDP 55102.
 ```
 
 To rebuild the .exe:

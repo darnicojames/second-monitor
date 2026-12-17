@@ -1,0 +1,9 @@
+{
+  "entrypoint": "worker.js",
+  "compatibilityDate": "2025-12-01",
+  "modules": [
+    { "name": "worker.js", "type": "esm", "path": "C:/Users/Niko/Downloads/make your laptop as second monitor/site/worker.js" }
+  ],
+  "assetsDirectory": "C:/Users/Niko/Downloads/make your laptop as second monitor/site",
+  "spa": true
+}
